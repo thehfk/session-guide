@@ -1502,6 +1502,69 @@
    "sessionNumber": "06",
    "topic": "시연회: 나는 어떤 종류의 일을 하는 사람인가",
    "file": "AX팀빌딩_2026-11-29.json"
+  },
+  {
+   "team": "0에서1로",
+   "date": "2026-12-03",
+   "sessionNumber": "06",
+   "topic": "발표와 다음 실행 계획",
+   "file": "0에서1로_2026-12-03.json"
+  },
+  {
+   "team": "리더의서재",
+   "date": "2026-12-04",
+   "sessionNumber": "06",
+   "topic": "《사람을 안다는 것》 데이비드 브룩스",
+   "file": "리더의서재_2026-12-04.json"
+  },
+  {
+   "team": "직장인문학",
+   "date": "2026-12-05",
+   "sessionNumber": "01",
+   "topic": "레드: 낭만적 환상 깨기",
+   "file": "직장인문학_2026-12-05.json"
+  },
+  {
+   "team": "팀오호츠크",
+   "date": "2026-12-05",
+   "sessionNumber": "01",
+   "topic": "멤버 자기소개",
+   "file": "팀오호츠크_2026-12-05.json"
+  },
+  {
+   "team": "CMO씽킹",
+   "date": "2026-12-06",
+   "sessionNumber": "06",
+   "topic": "AI 시대, CMO의 시야로 내년을 계획하기",
+   "file": "CMO씽킹_2026-12-06.json"
+  },
+  {
+   "team": "리더될준비",
+   "date": "2026-12-06",
+   "sessionNumber": "06",
+   "topic": "의사 결정과 문제 해결 (SOLVE)",
+   "file": "리더될준비_2026-12-06.json"
+  },
+  {
+   "team": "브랜드운영",
+   "date": "2026-12-06",
+   "sessionNumber": "01",
+   "topic": "브랜드 비전 보드 만들고 가야 할 방향 그리기",
+   "file": "브랜드운영_2026-12-06.json"
+  },
+  {
+   "team": "AI부사수(TUE)",
+   "date": "2026-12-08",
+   "sessionNumber": "01",
+   "topic": "자기소개와 AI 개념",
+   "file": "AI부사수(TUE)_2026-12-08.json"
+  },
+  {
+   "team": "브랜드언어",
+   "date": "2026-12-08",
+   "sessionNumber": "01",
+   "topic": "내 브랜드를 소개하고 정체성 정하기",
+   "file": "브랜드언어_2026-12-08.json"
   }
  ]
 }
