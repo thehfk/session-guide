@@ -1565,6 +1565,76 @@
    "sessionNumber": "01",
    "topic": "내 브랜드를 소개하고 정체성 정하기",
    "file": "브랜드언어_2026-12-08.json"
+  },
+  {
+   "team": "1인사업가",
+   "date": "2026-12-10",
+   "sessionNumber": "01",
+   "topic": "나는 어떤 사업을 하고 있는가",
+   "file": "1인사업가_2026-12-10.json"
+  },
+  {
+   "team": "매출전략가",
+   "date": "2026-12-10",
+   "sessionNumber": "01",
+   "topic": "매출 얼마나 되시나요? 3년 전, 지금, 그리고 3년 뒤",
+   "file": "매출전략가_2026-12-10.json"
+  },
+  {
+   "team": "리더의서재",
+   "date": "2026-12-11",
+   "sessionNumber": "01",
+   "topic": "《사피엔스》 유발 하라리",
+   "file": "리더의서재_2026-12-11.json"
+  },
+  {
+   "team": "영어의완성",
+   "date": "2026-12-11",
+   "sessionNumber": "06",
+   "topic": "The Professional English Makeover",
+   "file": "영어의완성_2026-12-11.json"
+  },
+  {
+   "team": "강점차별화",
+   "date": "2026-12-12",
+   "sessionNumber": "06",
+   "topic": "나만의 서사, 경력기술서 업데이트",
+   "file": "강점차별화_2026-12-12.json"
+  },
+  {
+   "team": "리더의AI",
+   "date": "2026-12-12",
+   "sessionNumber": "01",
+   "topic": "리더는 AI를 어떻게 써야 할까",
+   "file": "리더의AI_2026-12-12.json"
+  },
+  {
+   "team": "마흔인터뷰",
+   "date": "2026-12-12",
+   "sessionNumber": "01",
+   "topic": "충동적으로 떠나지 않기 위한 몇 가지 질문",
+   "file": "마흔인터뷰_2026-12-12.json"
+  },
+  {
+   "team": "AI부사수(SUN)",
+   "date": "2026-12-13",
+   "sessionNumber": "01",
+   "topic": "자기소개와 AI 개념",
+   "file": "AI부사수(SUN)_2026-12-13.json"
+  },
+  {
+   "team": "AI자동화",
+   "date": "2026-12-13",
+   "sessionNumber": "01",
+   "topic": "만들 도구 정하기: 우리 팀의 반복 업무 찾기",
+   "file": "AI자동화_2026-12-13.json"
+  },
+  {
+   "team": "서비스빌더",
+   "date": "2026-12-13",
+   "sessionNumber": "01",
+   "topic": "내 아이디어를 AI 컨셉 포스터로 만들고 함께할 팀 찾기",
+   "file": "서비스빌더_2026-12-13.json"
   }
  ]
 }
