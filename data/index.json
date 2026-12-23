@@ -1684,6 +1684,41 @@
    "sessionNumber": "02",
    "topic": "내 브랜드를 인격체로 설정하고 목소리를 한 문장으로 정하기",
    "file": "브랜드언어_2026-12-22.json"
+  },
+  {
+   "team": "리더의AI",
+   "date": "2026-12-26",
+   "sessionNumber": "02",
+   "topic": "AI에게 일을 잘 맡기는 법",
+   "file": "리더의AI_2026-12-26.json"
+  },
+  {
+   "team": "마흔인터뷰",
+   "date": "2026-12-26",
+   "sessionNumber": "02",
+   "topic": "에너지와 결핍의 지도",
+   "file": "마흔인터뷰_2026-12-26.json"
+  },
+  {
+   "team": "AI부사수(SUN)",
+   "date": "2026-12-27",
+   "sessionNumber": "02",
+   "topic": "설치 / 내 업무 적고 나눠 보기",
+   "file": "AI부사수(SUN)_2026-12-27.json"
+  },
+  {
+   "team": "AI자동화",
+   "date": "2026-12-27",
+   "sessionNumber": "02",
+   "topic": "AI 에이전트에게 반복 업무 맡겨보기",
+   "file": "AI자동화_2026-12-27.json"
+  },
+  {
+   "team": "서비스빌더",
+   "date": "2026-12-27",
+   "sessionNumber": "02",
+   "topic": "직접 인터뷰하고 조사해서 진짜 사용자 문제 찾기",
+   "file": "서비스빌더_2026-12-27.json"
   }
  ]
 }
